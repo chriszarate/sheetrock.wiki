@@ -6,3 +6,5 @@
 **[Kuppi](https://play.google.com/store/apps/details?id=com.leosoftwares.kuppi)** We use Sheetrock to display tables in our Android App. Thank u Chris.. Without ur help these projects will not be possible.
 
 **[AMillionBluePages.net](http://www.amillionbluepages.net)** scrapes Tumblr, Twitter, Instagram and Vine for tagged content keyed to specific pages of the novel _House of Leaves_ and then uses Sheetrock to create views of that content.
+
+**[MappingPiracy.github.io](http://mappingpiracy.github.io)** we use Sheetrock within our Angular web app to filter, map, and create trend graphs for maritime piracy incidents. We are querying against a dataset of ~7000 rows x ~25 columns.
